@@ -4,5 +4,5 @@ This fork include some patches of mine and i also try to merge changes maded by 
 
 I had a very bad time :)
 
-I forked the new sintatica frok from v7 renamed v8 here and i'm applying my patches there.
+I've also forked the new sintatica fork they did from v7 and called v8 here and i'm applying my patches there.
 
