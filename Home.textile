@@ -1,3 +1,8 @@
 This is based on the "old stable v7 from iBuildings":https://github.com/ibuildingsnl/ATK before a few guys decided to create a different version and reformatting all the code making very hard to port patches to the new repository.
 
 This fork include some patches of mine and i also try to merge changes maded by people who forked this.
+
+I had a very bad time :)
+
+I forked the new sintatica frok from v7 renamed v8 here and i'm applying my patches there.
+
